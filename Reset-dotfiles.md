@@ -34,6 +34,7 @@ dot add ~/.config/i3
 dot add ~/.config/polybar
 dot add ~/.config/nitrogen
 dot add ~/.vim/coc-settings.json
+dot add ~/.urxvt/ext
 ```
 Commit them and push it to Github
 ```
