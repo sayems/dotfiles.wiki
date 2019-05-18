@@ -33,6 +33,7 @@ dot add .vimrc
 dot add ~/.config/i3
 dot add ~/.config/polybar
 dot add ~/.config/nitrogen
+dot add ~/.config/compton/
 dot add ~/.vim/coc-settings.json
 dot add ~/.urxvt/ext
 ```
