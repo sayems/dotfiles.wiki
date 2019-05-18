@@ -36,6 +36,7 @@ dot add ~/.config/nitrogen
 dot add ~/.config/compton
 dot add ~/.vim/coc-settings.json
 dot add ~/.urxvt/ext
+dot add ~/.config/termite
 ```
 Commit them and push it to Github
 ```
