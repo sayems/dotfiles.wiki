@@ -30,6 +30,7 @@ dot add .gitignore
 dot add .Xresources
 dot add .zshrc
 dot add .vimrc
+dot add ~/.config/rofi
 dot add ~/.config/i3
 dot add ~/.config/polybar
 dot add ~/.config/nitrogen
