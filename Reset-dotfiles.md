@@ -38,6 +38,7 @@ dot add ~/.config/compton
 dot add ~/.vim/coc-settings.json
 dot add ~/.urxvt/ext
 dot add ~/.config/termite
+dot add ~/.config/conky
 ```
 Commit them and push it to Github
 ```
